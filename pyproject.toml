@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfd12"
+version = "1.0.0"
+description = "The 12 Steps to Navier-Stokes (after L. A. Barba's CFD Python) as a small, tested NumPy package"
+readme = "README.md"
+license = { text = "BSD-3-Clause" }
+authors = [{ name = "Piali Sarkar" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7", "sympy>=1.12"]
+
+[tool.setuptools]
+packages = ["cfd12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  This repository is a study implementation of Lorena A. Barba's
+  "12 Steps to Navier-Stokes". If you use it, please cite the original
+  work (preferred-citation below).
+title: "Navier-Stokes solver: the 12 Steps to Navier-Stokes in Python"
+authors:
+  - family-names: Sarkar
+    given-names: Piali
+version: 1.0.0
+repository-code: "https://github.com/piali7/navier-stokes-solver"
+date-released: 2026-12-01
+license: BSD-3-Clause
+preferred-citation:
+  type: article
+  title: "CFD Python: the 12 steps to Navier-Stokes equations"
+  authors:
+    - family-names: Barba
+      given-names: Lorena A.
+    - family-names: Forsyth
+      given-names: Gilbert F.
+  journal: "Journal of Open Source Education"
+  volume: 1
+  issue: 9
+  start: 21
+  year: 2018
+  doi: 10.21105/jose.00021
+  url: "https://github.com/barbagroup/CFDPython"
